@@ -202,3 +202,16 @@ if st.button("Predict Productivity"):
     fig, ax = plt.subplots()
     shap.bar_plot(shap_values[0], show=False)
     st.pyplot(fig)
+
+# -------------------------------
+    # User-friendly SHAP explanation
+    # -------------------------------
+    st.subheader("Understanding the SHAP Graph 🌟")
+    st.info("""
+    - **Red bars = helping** → This factor is increasing productivity for this student.
+    - **Blue bars = hurting** → This factor is decreasing productivity for this student.
+    - Blue doesn’t mean the factor is bad in general; red doesn’t mean it’s always good.
+    - Example: You studied 4 hours but the bar is blue → it’s because the average student studies more hours, so this value is pulling the score down.
+    - Essentially, the graph compares this student's value to the average student to show what is pushing the score up or down.
+    """)
+

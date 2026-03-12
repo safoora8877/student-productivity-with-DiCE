@@ -5,5 +5,4 @@ shap
 matplotlib
 scikit-learn
 xgboost
-DiCE
-
+dice-ml
